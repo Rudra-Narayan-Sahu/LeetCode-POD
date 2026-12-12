@@ -78,6 +78,7 @@
 | [0001-two-sum](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0011-container-with-most-water) |
 | [0036-valid-sudoku](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0059-spiral-matrix-ii) |
 | [0088-merge-sorted-array](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0088-merge-sorted-array) |
@@ -233,6 +234,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0011-container-with-most-water) |
+| [0042-trapping-rain-water](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0142-linked-list-cycle-ii) |
 | [0658-find-k-closest-elements](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0658-find-k-closest-elements) |
@@ -241,6 +243,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0042-trapping-rain-water) |
 | [0224-basic-calculator](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0224-basic-calculator) |
 | [0678-valid-parenthesis-string](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0856-score-of-parentheses) |
@@ -363,6 +366,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0042-trapping-rain-water) |
 | [0115-distinct-subsequences](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0213-house-robber-ii) |
@@ -489,4 +493,8 @@
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
