@@ -92,6 +92,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0658-find-k-closest-elements) |
 | [0746-min-cost-climbing-stairs](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0746-min-cost-climbing-stairs) |
+| [0875-koko-eating-bananas](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/1140-stone-game-ii) |
 | [1260-shift-2d-grid](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/1260-shift-2d-grid) |
@@ -306,6 +307,7 @@
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0658-find-k-closest-elements) |
+| [0875-koko-eating-bananas](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0875-koko-eating-bananas) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/2089-find-target-indices-after-sorting-array) |
