@@ -66,6 +66,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -187,6 +188,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -279,6 +281,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/2073-time-needed-to-buy-tickets) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
