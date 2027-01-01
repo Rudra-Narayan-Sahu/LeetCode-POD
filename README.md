@@ -310,6 +310,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0278-first-bad-version) |
 | [0658-find-k-closest-elements](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0658-find-k-closest-elements) |
 | [0875-koko-eating-bananas](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0875-koko-eating-bananas) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -510,4 +511,8 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0042-trapping-rain-water) |
 | [2104-sum-of-subarray-ranges](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/2104-sum-of-subarray-ranges) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Rudra-Narayan-Sahu/Contribution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
